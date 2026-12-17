@@ -1,0 +1,194 @@
+{
+  "inventory": "../Downstream_Use_Indicators_Test_Cases.xlsx",
+  "scenarios": [
+    {
+      "key": "all-count",
+      "test_id": "DUI-029",
+      "scenario": "All pill count matches the visible document type rows (partial)",
+      "expected": "After selecting All, its count matches visible rows; the first-login default and pre-feature baseline are not verified",
+      "action": "single_filter",
+      "params": {"filter": "All"},
+      "depends_on": []
+    },
+    {
+      "key": "used-only",
+      "test_id": "DUI-030",
+      "scenario": "Used downstream shows only types with usage tags",
+      "expected": "Visible types equal the baseline types with at least one DE, LOS or Rules tag",
+      "action": "single_filter",
+      "params": {"filter": "Used downstream"},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "de-only",
+      "test_id": "DUI-031",
+      "scenario": "DE pill shows DE-tagged types",
+      "expected": "Visible types match the baseline DE-tagged types",
+      "action": "single_filter",
+      "params": {"filter": "DE", "require_nonempty": true},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "los-only",
+      "test_id": "DUI-031",
+      "scenario": "LOS pill shows LOS-tagged types",
+      "expected": "Visible types match the baseline LOS-tagged types",
+      "action": "single_filter",
+      "params": {"filter": "LOS", "require_nonempty": true},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "rules-only",
+      "test_id": "DUI-031",
+      "scenario": "Rules pill shows Rules-tagged types",
+      "expected": "Visible types match the baseline Rules-tagged types",
+      "action": "single_filter",
+      "params": {"filter": "Rules", "require_nonempty": true},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "de-count",
+      "test_id": "DUI-033",
+      "scenario": "DE pill count matches DE-tagged types",
+      "expected": "The DE pill count matches the number of baseline DE-tagged types",
+      "action": "single_filter",
+      "params": {"filter": "DE"},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "los-count",
+      "test_id": "DUI-033",
+      "scenario": "LOS pill count matches LOS-tagged types",
+      "expected": "The LOS pill count matches the number of baseline LOS-tagged types",
+      "action": "single_filter",
+      "params": {"filter": "LOS"},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "rules-count",
+      "test_id": "DUI-033",
+      "scenario": "Rules pill count matches Rules-tagged types",
+      "expected": "The Rules pill count matches the number of baseline Rules-tagged types, including zero",
+      "action": "single_filter",
+      "params": {"filter": "Rules"},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "de-rules-or",
+      "test_id": "DUI-032",
+      "scenario": "DE and Rules filters combine with OR",
+      "expected": "DE-only and Rules-only types remain visible, while LOS-only types are hidden",
+      "action": "combine_or",
+      "params": {"filters": ["DE", "Rules"], "require_distinct_tags": ["DE", "Rules", "LOS"]},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "clear-los-rules",
+      "test_id": "DUI-035",
+      "scenario": "Clear resets selected LOS and Rules filters",
+      "expected": "Clear restores All and the baseline document list",
+      "action": "reset_all",
+      "params": {"active_before": ["LOS", "Rules"]},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "de-tags-on-versions",
+      "test_id": "DUI-004",
+      "scenario": "DE-tagged multi-version type shows DE on every version",
+      "expected": "Each visible version of a DE-tagged type with at least two versions shows DE",
+      "action": "de_tags_on_versions",
+      "params": {},
+      "depends_on": []
+    },
+    {
+      "key": "de-tooltip-format",
+      "test_id": "DUI-001",
+      "scenario": "DE tooltip displays a field count (partial)",
+      "expected": "A visible DE tag has the expected field-count tooltip format; DEaaS configuration is not independently checked",
+      "action": "usage_tooltip_format",
+      "params": {"tag": "DE"},
+      "depends_on": []
+    },
+    {
+      "key": "los-tooltip-format",
+      "test_id": "DUI-005",
+      "scenario": "LOS tooltip displays total and only-source counts (partial)",
+      "expected": "A visible LOS tag has valid total and only-source count formatting; mapping configuration is not independently checked",
+      "action": "usage_tooltip_format",
+      "params": {"tag": "LOS"},
+      "depends_on": []
+    },
+    {
+      "key": "los-only-source-positive-marker",
+      "test_id": "DUI-009",
+      "scenario": "LOS positive only-source count has marker class (partial)",
+      "expected": "A visible LOS tag with a positive only-source tooltip count has the only-source marker class; amber color and configuration are not checked",
+      "action": "los_only_source_marker",
+      "params": {"positive": true},
+      "depends_on": []
+    },
+    {
+      "key": "los-only-source-zero-marker",
+      "test_id": "DUI-010",
+      "scenario": "LOS zero only-source count has no marker class (partial)",
+      "expected": "A visible LOS tag with zero or omitted only-source count lacks the only-source marker class; indicator appearance and configuration are not checked",
+      "action": "los_only_source_marker",
+      "params": {"positive": false},
+      "depends_on": []
+    },
+    {
+      "key": "rules-tooltip-format",
+      "test_id": "DUI-016",
+      "scenario": "Rules tooltip displays a count and names (partial)",
+      "expected": "A visible Rules tag has a nonzero count and names; active rule configuration is not independently checked",
+      "action": "usage_tooltip_format",
+      "params": {"tag": "Rules"},
+      "depends_on": []
+    },
+    {
+      "key": "narrow-drawer-usage-tags",
+      "test_id": "DUI-025",
+      "scenario": "Usage tags move below names in a 260 px drawer (partial)",
+      "expected": "At 260 px, visible usage tags appear below the name without overlapping controls; return to one line at 320 px is not verified",
+      "action": "usage_tags_narrow_layout",
+      "params": {"target_width": 260},
+      "depends_on": []
+    },
+    {
+      "key": "usage-tag-neutral-style",
+      "test_id": "DUI-024",
+      "scenario": "DE, LOS and Rules tags use one neutral style (partial)",
+      "expected": "DE, LOS and Rules have identical computed text and background styling; the amber dot is not checked",
+      "action": "usage_tag_neutral_style",
+      "params": {},
+      "depends_on": []
+    },
+    {
+      "key": "usage-field-removed",
+      "test_id": "DUI-039",
+      "scenario": "Document-types response with usage omitted (partial)",
+      "expected": "With usage removed locally from the response, document rows and search remain visible and usage pills and tags are hidden; console errors are not checked",
+      "action": "usage_field_removed",
+      "params": {},
+      "depends_on": []
+    },
+    {
+      "key": "new-document-type-tags",
+      "test_id": "DUI-027",
+      "scenario": "New Document type options match drawer usage tags (partial)",
+      "expected": "One tagged and one untagged type option match their drawer tags; version options are not checked and no document is created",
+      "action": "new_document_type_tags",
+      "params": {},
+      "depends_on": ["all-count"]
+    },
+    {
+      "key": "los-filter-during-page-drag",
+      "test_id": "DUI-037",
+      "scenario": "LOS-filter drag to an untagged type (partial, moves a page)",
+      "expected": "While dragging, all types are visible; the page moves to an untagged target and the LOS filter is reapplied; Rules-filter behavior is not checked",
+      "action": "drag_with_los_filter",
+      "params": {},
+      "depends_on": ["all-count"]
+    }
+  ]
+}

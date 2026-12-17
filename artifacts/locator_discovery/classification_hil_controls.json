@@ -1,0 +1,6750 @@
+{
+  "pageUrl": "https://uat.msuiteai.com/",
+  "controls": [
+    {
+      "tag": "button",
+      "text": "Reset Loan",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Note: Clicking reset will revert all changes to the initial state, and this cannot be undone.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "btn btn-sm btn-outline-secondary",
+      "parentTag": "div",
+      "parentClass": "flex-grow-1 d-flex align-items-center",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "undo",
+      "role": "",
+      "ariaLabel": "",
+      "title": "No actions to undo",
+      "id": "undoAllBtn",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "btn btn-outline-primary undo-main-btn",
+      "parentTag": "div",
+      "parentClass": "btn-group btn-group-sm undo-btn-group me-3",
+      "disabled": true,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "arrow_drop_down",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Undo history",
+      "id": "undoHistoryToggle",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "btn btn-outline-primary undo-history-toggle",
+      "parentTag": "div",
+      "parentClass": "btn-group btn-group-sm undo-btn-group me-3",
+      "disabled": true,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "Export preview",
+      "role": "",
+      "ariaLabel": "",
+      "title": "See what each document will be called in the LOS",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "btn btn-sm btn-outline-primary export-preview-btn me-2 ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "d-flex align-items-center justify-content-end",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "All9",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Every document type in this loan",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "Used downstream7",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types Data Extraction, LOS fields or rules read",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "DE7",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types Data Extraction reads",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "LOS7",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types that supply LOS fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "button",
+      "text": "Rules0",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types the rules read",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "button"
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "text",
+      "placeholder": "Search Document or Code",
+      "className": "form-control flex-grow-1 ng-untouched ng-pristine ng-valid",
+      "parentTag": "div",
+      "parentClass": "dt-search flex-grow-1 position-relative",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "input"
+    },
+    {
+      "tag": "a",
+      "text": "Underwriting",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "Checklists",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "Configuration",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Filter by Borrower",
+      "id": "borrowerFilterIcon",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "searchFilter filter-disabled",
+      "parentTag": "div",
+      "parentClass": "dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "1-4_FAMILY_RIDER 1",
+      "role": "",
+      "ariaLabel": "",
+      "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "CLOSING DISCLOSURE DE LOS 15",
+      "role": "",
+      "ariaLabel": "",
+      "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-APPRAISAL_REPORT_1004 DE LOS 28",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-FLOOD CERTIFICATE DE LOS 2",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-HOI_POLICY DE LOS 6",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-HOI_POLICY (DTSPROHP)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-PURCHASE CONTRACT DE LOS 12",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-PURCHASE CONTRACT (DTSPROPC)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-TITLE REPORT DE LOS 24",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-TITLE REPORT (DTSPROTR)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "TAX INFORMATION SHEET DE LOS 6",
+      "role": "",
+      "ariaLabel": "",
+      "title": "TAX INFORMATION SHEET (DTSTAXIS)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "a"
+    },
+    {
+      "tag": "a",
+      "text": "Underwriting",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[role='button']"
+    },
+    {
+      "tag": "a",
+      "text": "Checklists",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[role='button']"
+    },
+    {
+      "tag": "a",
+      "text": "Configuration",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[role='button']"
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[role='button']"
+    },
+    {
+      "tag": "span",
+      "text": "00:16:05",
+      "role": "",
+      "ariaLabel": "Time spent on this loan. Pauses when the tab is hidden or after 3 minutes without activity. 00:16:05",
+      "title": "Time spent on this loan. Pauses when the tab is hidden or after 3 minutes without activity.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "classification-timer ng-star-inserted counting",
+      "parentTag": "app-classification-timer",
+      "parentClass": "ms-3",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "Reset Loan",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Note: Clicking reset will revert all changes to the initial state, and this cannot be undone.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "btn btn-sm btn-outline-secondary",
+      "parentTag": "div",
+      "parentClass": "flex-grow-1 d-flex align-items-center",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "undo",
+      "role": "",
+      "ariaLabel": "",
+      "title": "No actions to undo",
+      "id": "undoAllBtn",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "btn btn-outline-primary undo-main-btn",
+      "parentTag": "div",
+      "parentClass": "btn-group btn-group-sm undo-btn-group me-3",
+      "disabled": true,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "arrow_drop_down",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Undo history",
+      "id": "undoHistoryToggle",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "btn btn-outline-primary undo-history-toggle",
+      "parentTag": "div",
+      "parentClass": "btn-group btn-group-sm undo-btn-group me-3",
+      "disabled": true,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "Export preview 8",
+      "role": "",
+      "ariaLabel": "",
+      "title": "See what each document will be called in the LOS",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "btn btn-sm btn-outline-primary export-preview-btn me-2 ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "d-flex align-items-center justify-content-end",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Filter by Borrower",
+      "id": "borrowerFilterIcon",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "searchFilter filter-disabled",
+      "parentTag": "div",
+      "parentClass": "dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "All9",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Every document type in this loan",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "Used downstream7",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types Data Extraction, LOS fields or rules read",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "DE7",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types Data Extraction reads",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "LOS7",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types that supply LOS fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "button",
+      "text": "Rules0",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Types the rules read",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "button",
+      "placeholder": "",
+      "className": "usage-pill ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "usage-filter ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "1-4_FAMILY_RIDER 1",
+      "role": "",
+      "ariaLabel": "",
+      "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "CLOSING DISCLOSURE DE LOS 15",
+      "role": "",
+      "ariaLabel": "",
+      "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 3013 fields",
+      "title": "Data Extraction: 3013 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 32 fields, 18 only from this document",
+      "title": "LOS fields: 32 fields, 18 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-APPRAISAL_REPORT_1004 DE LOS 28",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 911 fields",
+      "title": "Data Extraction: 911 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 17 fields",
+      "title": "LOS fields: 17 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-FLOOD CERTIFICATE DE LOS 2",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 54 fields",
+      "title": "Data Extraction: 54 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 8 fields, 2 only from this document",
+      "title": "LOS fields: 8 fields, 2 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-HOI_POLICY DE LOS 6",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-HOI_POLICY (DTSPROHP)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 67 fields",
+      "title": "Data Extraction: 67 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 12 fields, 3 only from this document",
+      "title": "LOS fields: 12 fields, 3 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-PURCHASE CONTRACT DE LOS 12",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-PURCHASE CONTRACT (DTSPROPC)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 81 fields",
+      "title": "Data Extraction: 81 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 11 fields, 1 only from this document",
+      "title": "LOS fields: 11 fields, 1 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "PROPERTY-TITLE REPORT DE LOS 24",
+      "role": "",
+      "ariaLabel": "",
+      "title": "PROPERTY-TITLE REPORT (DTSPROTR)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 67 fields",
+      "title": "Data Extraction: 67 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 13 fields, 2 only from this document",
+      "title": "LOS fields: 13 fields, 2 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "a",
+      "text": "TAX INFORMATION SHEET DE LOS 6",
+      "role": "",
+      "ariaLabel": "",
+      "title": "TAX INFORMATION SHEET (DTSTAXIS)",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "txtTruncate ng-star-inserted",
+      "parentTag": "li",
+      "parentClass": "submenu ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 49 fields",
+      "title": "Data Extraction: 49 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 20 fields, 9 only from this document",
+      "title": "LOS fields: 20 fields, 9 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "role": "separator",
+      "ariaLabel": "Resize the Document Type panel",
+      "title": "Drag to resize. Double-click to fit the names.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "drawer-resize-handle",
+      "parentTag": "mat-card",
+      "parentClass": "mat-mdc-card mdc-card shadow-sm mat-mdc-card-outlined mdc-card--outlined",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "00:02:04",
+      "role": "",
+      "ariaLabel": "Time spent on this document. Pauses when the tab is hidden or after 3 minutes without activity. 00:02:04",
+      "title": "Time spent on this document. Pauses when the tab is hidden or after 3 minutes without activity.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "classification-timer ng-star-inserted counting",
+      "parentTag": "app-classification-timer",
+      "parentClass": "ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "00:00:00",
+      "role": "",
+      "ariaLabel": "Time spent on this document's metadata. Pauses when the tab is hidden or after 3 minutes without activity. 00:00:00",
+      "title": "Time spent on this document's metadata. Pauses when the tab is hidden or after 3 minutes without activity.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "classification-timer ng-star-inserted",
+      "parentTag": "app-classification-timer",
+      "parentClass": "ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[title]"
+    },
+    {
+      "tag": "span",
+      "text": "00:16:06",
+      "role": "",
+      "ariaLabel": "Time spent on this loan. Pauses when the tab is hidden or after 3 minutes without activity. 00:16:06",
+      "title": "Time spent on this loan. Pauses when the tab is hidden or after 3 minutes without activity.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "classification-timer ng-star-inserted counting",
+      "parentTag": "app-classification-timer",
+      "parentClass": "ms-3",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "div",
+      "text": "undo arrow_drop_down",
+      "role": "group",
+      "ariaLabel": "Undo actions",
+      "title": "",
+      "id": "undoBtnGroup",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "btn-group btn-group-sm undo-btn-group me-3",
+      "parentTag": "div",
+      "parentClass": "d-flex align-items-center justify-content-end",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "8",
+      "role": "",
+      "ariaLabel": "8 need attention",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "export-preview-count ng-star-inserted",
+      "parentTag": "button",
+      "parentClass": "btn btn-sm btn-outline-primary export-preview-btn me-2 ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "div",
+      "text": "All9 Used downstream7 DE7 LOS7 Rules0",
+      "role": "group",
+      "ariaLabel": "Show the document types read downstream",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-filter ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "mat-expansion-panel-body ng-tns-c857250080-3",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "section",
+      "text": "Expected, not in this loan",
+      "role": "",
+      "ariaLabel": "Expected, not in this loan",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "expected-group ng-star-inserted",
+      "parentTag": "app-expected-documents-group",
+      "parentClass": "ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 3013 fields",
+      "title": "Data Extraction: 3013 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 32 fields, 18 only from this document",
+      "title": "LOS fields: 32 fields, 18 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 911 fields",
+      "title": "Data Extraction: 911 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 17 fields",
+      "title": "LOS fields: 17 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 54 fields",
+      "title": "Data Extraction: 54 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 8 fields, 2 only from this document",
+      "title": "LOS fields: 8 fields, 2 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 67 fields",
+      "title": "Data Extraction: 67 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 12 fields, 3 only from this document",
+      "title": "LOS fields: 12 fields, 3 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 81 fields",
+      "title": "Data Extraction: 81 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 11 fields, 1 only from this document",
+      "title": "LOS fields: 11 fields, 1 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 67 fields",
+      "title": "Data Extraction: 67 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 13 fields, 2 only from this document",
+      "title": "LOS fields: 13 fields, 2 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "DE",
+      "role": "",
+      "ariaLabel": "Data Extraction: 49 fields",
+      "title": "Data Extraction: 49 fields",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "LOS",
+      "role": "",
+      "ariaLabel": "LOS fields: 20 fields, 9 only from this document",
+      "title": "LOS fields: 20 fields, 9 only from this document",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-tag only-source ng-star-inserted",
+      "parentTag": "span",
+      "parentClass": "usage-tags ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "role": "separator",
+      "ariaLabel": "Resize the Document Type panel",
+      "title": "Drag to resize. Double-click to fit the names.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "drawer-resize-handle",
+      "parentTag": "mat-card",
+      "parentClass": "mat-mdc-card mdc-card shadow-sm mat-mdc-card-outlined mdc-card--outlined",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "00:02:05",
+      "role": "",
+      "ariaLabel": "Time spent on this document. Pauses when the tab is hidden or after 3 minutes without activity. 00:02:05",
+      "title": "Time spent on this document. Pauses when the tab is hidden or after 3 minutes without activity.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "classification-timer ng-star-inserted counting",
+      "parentTag": "app-classification-timer",
+      "parentClass": "ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "span",
+      "text": "00:00:00",
+      "role": "",
+      "ariaLabel": "Time spent on this document's metadata. Pauses when the tab is hidden or after 3 minutes without activity. 00:00:00",
+      "title": "Time spent on this document's metadata. Pauses when the tab is hidden or after 3 minutes without activity.",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "classification-timer ng-star-inserted",
+      "parentTag": "app-classification-timer",
+      "parentClass": "ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[aria-label]"
+    },
+    {
+      "tag": "label",
+      "text": "Filter: No Filter Applied",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "flex-grow-1 ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "divFilter align-items-center d-flex justify-content-between my-2 ng-tns-c857250080-3",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "label"
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "Filter by Borrower",
+      "id": "borrowerFilterIcon",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "searchFilter filter-disabled",
+      "parentTag": "div",
+      "parentClass": "dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='filter' i]"
+    },
+    {
+      "tag": "div",
+      "text": "All9 Used downstream7 DE7 LOS7 Rules0",
+      "role": "group",
+      "ariaLabel": "Show the document types read downstream",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "usage-filter ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "mat-expansion-panel-body ng-tns-c857250080-3",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='filter' i]"
+    },
+    {
+      "tag": "div",
+      "text": "Filter: No Filter Applied",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "divFilter align-items-center d-flex justify-content-between my-2 ng-tns-c857250080-3",
+      "parentTag": "div",
+      "parentClass": "mat-expansion-panel-body ng-tns-c857250080-3",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='filter' i]"
+    },
+    {
+      "tag": "div",
+      "text": "View Original Page 1",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "cdk-drag list-item thumbnail-wrapper mb-4 ng-star-inserted",
+      "parentTag": "div",
+      "parentClass": "cdk-drop-list list-item-view example-boundary h-100",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drag' i]"
+    },
+    {
+      "tag": "li",
+      "text": "Underwriting",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-item dropdown",
+      "parentTag": "ul",
+      "parentClass": "nav navbar-nav ms-auto mb-2 mb-lg-0",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "a",
+      "text": "Underwriting",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "li",
+      "text": "Checklists",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-item dropdown",
+      "parentTag": "ul",
+      "parentClass": "nav navbar-nav ms-auto mb-2 mb-lg-0",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "a",
+      "text": "Checklists",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "li",
+      "text": "Configuration",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-item dropdown",
+      "parentTag": "ul",
+      "parentClass": "nav navbar-nav ms-auto mb-2 mb-lg-0",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "a",
+      "text": "Configuration",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "li",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-item dropdown ng-star-inserted",
+      "parentTag": "ul",
+      "parentClass": "nav navbar-nav ms-auto mb-2 mb-lg-0",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "role": "button",
+      "ariaLabel": "",
+      "title": "",
+      "id": "dropdownMenuButton",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-link dropdown-toggle",
+      "parentTag": "li",
+      "parentClass": "nav-item dropdown ng-star-inserted",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "li",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "nav-item dropdown",
+      "parentTag": "ul",
+      "parentClass": "d-flex header-nav ps-0 me-2",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "borrowerFilterDropdownWrapper",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "dropdown",
+      "parentTag": "div",
+      "parentClass": "d-flex align-items-center justify-content-between tree-search ng-tns-c857250080-3",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    },
+    {
+      "tag": "div",
+      "text": "View Original Page 1",
+      "role": "",
+      "ariaLabel": "",
+      "title": "",
+      "id": "tile1-list-grid",
+      "name": "",
+      "testId": "",
+      "type": "",
+      "placeholder": "",
+      "className": "cdk-drop-list list-item-view example-boundary h-100",
+      "parentTag": "div",
+      "parentClass": "img-list-view zoom-0",
+      "disabled": false,
+      "draggable": "",
+      "sourceSelector": "[class*='drop' i]"
+    }
+  ],
+  "documentRowCandidates": {
+    "#sidebar li": {
+      "matchCount": 9,
+      "visibleSample": [
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+              "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 40,
+          "x": 32,
+          "y": 457,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 35,
+          "x": 32,
+          "y": 503,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    "#sidebar ul li": {
+      "matchCount": 9,
+      "visibleSample": [
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+              "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 40,
+          "x": 32,
+          "y": 457,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 35,
+          "x": 32,
+          "y": 503,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    "#sidebar a": {
+      "matchCount": 9,
+      "visibleSample": [
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+          "role": "",
+          "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+          "ariaLabel": "",
+          "textLength": 40,
+          "x": 32,
+          "y": 457,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+          "ariaLabel": "",
+          "textLength": 35,
+          "x": 32,
+          "y": 503,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    "#sidebar span": {
+      "matchCount": 58,
+      "visibleSample": [
+        {
+          "tag": "span",
+          "id": "",
+          "className": "head-title",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 26,
+          "x": 81,
+          "y": 304,
+          "width": 188,
+          "height": 18,
+          "children": []
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 16,
+          "x": 82,
+          "y": 346,
+          "width": 165,
+          "height": 17,
+          "children": []
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "page-count-badge ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 1,
+          "x": 255,
+          "y": 344,
+          "width": 20,
+          "height": 20,
+          "children": []
+        }
+      ]
+    },
+    "#sidebar .txtTruncate": {
+      "matchCount": 18,
+      "visibleSample": [
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+          "role": "",
+          "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 16,
+          "x": 82,
+          "y": 346,
+          "width": 165,
+          "height": 17,
+          "children": []
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 82,
+          "y": 379,
+          "width": 108,
+          "height": 34,
+          "children": []
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    "#sidebar .node-icon": {
+      "matchCount": 9,
+      "visibleSample": [
+        {
+          "tag": "i",
+          "id": "",
+          "className": "bi node-icon bi-folder2",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 60,
+          "y": 342,
+          "width": 16,
+          "height": 24,
+          "children": []
+        },
+        {
+          "tag": "i",
+          "id": "",
+          "className": "bi node-icon bi-folder2",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 60,
+          "y": 384,
+          "width": 16,
+          "height": 24,
+          "children": []
+        },
+        {
+          "tag": "i",
+          "id": "",
+          "className": "bi node-icon bi-folder2",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 60,
+          "y": 426,
+          "width": 16,
+          "height": 24,
+          "children": []
+        },
+        {
+          "tag": "i",
+          "id": "",
+          "className": "bi node-icon bi-folder2",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 60,
+          "y": 467,
+          "width": 16,
+          "height": 24,
+          "children": []
+        },
+        {
+          "tag": "i",
+          "id": "",
+          "className": "bi node-icon bi-folder2",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 60,
+          "y": 514,
+          "width": 16,
+          "height": 24,
+          "children": []
+        }
+      ]
+    },
+    ".doc-doctype li": {
+      "matchCount": 9,
+      "visibleSample": [
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+              "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 40,
+          "x": 32,
+          "y": 457,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 35,
+          "x": 32,
+          "y": 503,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".doc-doctype a": {
+      "matchCount": 11,
+      "visibleSample": [
+        {
+          "tag": "a",
+          "id": "borrowerFilterIcon",
+          "className": "searchFilter filter-disabled",
+          "role": "",
+          "title": "Filter by Borrower",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 274,
+          "y": 154,
+          "width": 20,
+          "height": 26,
+          "children": [
+            {
+              "tag": "i",
+              "className": "bi bi-funnel",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+          "role": "",
+          "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+          "ariaLabel": "",
+          "textLength": 40,
+          "x": 32,
+          "y": 457,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".doc-doctype .txtTruncate": {
+      "matchCount": 18,
+      "visibleSample": [
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+          "role": "",
+          "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 16,
+          "x": 82,
+          "y": 346,
+          "width": 165,
+          "height": 17,
+          "children": []
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 82,
+          "y": 379,
+          "width": 108,
+          "height": 34,
+          "children": []
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".doc-doctype *": {
+      "matchCount": 148,
+      "visibleSample": [
+        {
+          "tag": "mat-card",
+          "id": "",
+          "className": "mat-mdc-card mdc-card shadow-sm mat-mdc-card-outlined mdc-card--outlined",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 404,
+          "x": 15,
+          "y": 102,
+          "width": 300,
+          "height": 570,
+          "children": [
+            {
+              "tag": "mat-card-header",
+              "className": "mat-mdc-card-header docTitle w-100",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "mat-card-content",
+              "className": "mat-mdc-card-content",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "div",
+              "className": "drawer-resize-handle",
+              "title": "Drag to resize. Double-click to fit the names.",
+              "ariaLabel": "Resize the Document Type panel"
+            }
+          ]
+        },
+        {
+          "tag": "mat-card-header",
+          "id": "",
+          "className": "mat-mdc-card-header docTitle w-100",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 36,
+          "x": 16,
+          "y": 103,
+          "width": 298,
+          "height": 45,
+          "children": [
+            {
+              "tag": "div",
+              "className": "mat-mdc-card-header-text",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mat-mdc-card-header-text",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 36,
+          "x": 28,
+          "y": 113,
+          "width": 274,
+          "height": 24,
+          "children": [
+            {
+              "tag": "mat-card-title",
+              "className": "mat-mdc-card-title d-flex align-items-center justify-content-between w-100",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "mat-card-title",
+          "id": "",
+          "className": "mat-mdc-card-title d-flex align-items-center justify-content-between w-100",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 36,
+          "x": 28,
+          "y": 113,
+          "width": 274,
+          "height": 24,
+          "children": [
+            {
+              "tag": "span",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "button",
+              "className": "btn btn-sm btn-outline-primary",
+              "title": "Add a new document type to this loan",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "flex-grow-1",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "div",
+              "className": "d-flex align-items-center disabled",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 13,
+          "x": 28,
+          "y": 114,
+          "width": 97,
+          "height": 21,
+          "children": []
+        },
+        {
+          "tag": "button",
+          "id": "newDocBtn",
+          "className": "btn btn-sm btn-outline-primary",
+          "role": "",
+          "title": "Add a new document type to this loan",
+          "ariaLabel": "",
+          "textLength": 3,
+          "x": 129,
+          "y": 113,
+          "width": 55,
+          "height": 24,
+          "children": [
+            {
+              "tag": "i",
+              "className": "bi bi-plus-lg me-1",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "i",
+          "id": "",
+          "className": "bi bi-plus-lg me-1",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 138,
+          "y": 117,
+          "width": 11,
+          "height": 14,
+          "children": []
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "d-flex align-items-center disabled",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 191,
+          "y": 114,
+          "width": 111,
+          "height": 21,
+          "children": [
+            {
+              "tag": "span",
+              "className": "reviewNeeded2",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "reviewNeeded2",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 191,
+          "y": 121,
+          "width": 7,
+          "height": 7,
+          "children": []
+        },
+        {
+          "tag": "mat-card-content",
+          "id": "",
+          "className": "mat-mdc-card-content",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 524,
+          "children": [
+            {
+              "tag": "mat-accordion",
+              "className": "mat-accordion",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "mat-accordion",
+          "id": "",
+          "className": "mat-accordion",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 524,
+          "children": [
+            {
+              "tag": "mat-expansion-panel",
+              "className": "mat-expansion-panel ng-tns-c857250080-3 mat-expanded mat-expansion-panel-spacing ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "mat-expansion-panel",
+          "id": "",
+          "className": "mat-expansion-panel ng-tns-c857250080-3 mat-expanded mat-expansion-panel-spacing ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 524,
+          "children": [
+            {
+              "tag": "div",
+              "className": "mat-expansion-panel-content ng-tns-c857250080-3 ng-trigger ng-trigger-bodyExpansion",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "cdk-accordion-child-0",
+          "className": "mat-expansion-panel-content ng-tns-c857250080-3 ng-trigger ng-trigger-bodyExpansion",
+          "role": "region",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 523,
+          "children": [
+            {
+              "tag": "div",
+              "className": "mat-expansion-panel-body ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mat-expansion-panel-body ng-tns-c857250080-3",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 523,
+          "children": [
+            {
+              "tag": "div",
+              "className": "d-flex align-items-center justify-content-between tree-search ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "div",
+              "className": "usage-filter ng-star-inserted",
+              "title": "",
+              "ariaLabel": "Show the document types read downstream"
+            },
+            {
+              "tag": "div",
+              "className": "divFilter align-items-center d-flex justify-content-between my-2 ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "nav",
+              "className": "ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "d-flex align-items-center justify-content-between tree-search ng-tns-c857250080-3",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 32,
+          "y": 147,
+          "width": 266,
+          "height": 43,
+          "children": [
+            {
+              "tag": "div",
+              "className": "dt-search flex-grow-1 position-relative",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "div",
+              "className": "dropdown",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "dt-search flex-grow-1 position-relative",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 37,
+          "y": 151,
+          "width": 231,
+          "height": 34,
+          "children": [
+            {
+              "tag": "input",
+              "className": "form-control flex-grow-1 ng-untouched ng-pristine ng-valid",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "input",
+          "id": "",
+          "className": "form-control flex-grow-1 ng-untouched ng-pristine ng-valid",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 37,
+          "y": 151,
+          "width": 231,
+          "height": 34,
+          "children": []
+        },
+        {
+          "tag": "div",
+          "id": "borrowerFilterDropdownWrapper",
+          "className": "dropdown",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 274,
+          "y": 156,
+          "width": 20,
+          "height": 24,
+          "children": [
+            {
+              "tag": "a",
+              "className": "searchFilter filter-disabled",
+              "title": "Filter by Borrower",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "borrowerFilterIcon",
+          "className": "searchFilter filter-disabled",
+          "role": "",
+          "title": "Filter by Borrower",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 274,
+          "y": 154,
+          "width": 20,
+          "height": 26,
+          "children": [
+            {
+              "tag": "i",
+              "className": "bi bi-funnel",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "i",
+          "id": "",
+          "className": "bi bi-funnel",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 274,
+          "y": 154,
+          "width": 20,
+          "height": 26,
+          "children": []
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "usage-filter ng-star-inserted",
+          "role": "group",
+          "title": "",
+          "ariaLabel": "Show the document types read downstream",
+          "textLength": 37,
+          "x": 32,
+          "y": 198,
+          "width": 266,
+          "height": 48,
+          "children": [
+            {
+              "tag": "button",
+              "className": "usage-pill",
+              "title": "Every document type in this loan",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "button",
+              "className": "usage-pill",
+              "title": "Types Data Extraction, LOS fields or rules read",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "button",
+              "className": "usage-pill ng-star-inserted",
+              "title": "Types Data Extraction reads",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "button",
+              "className": "usage-pill ng-star-inserted",
+              "title": "Types that supply LOS fields",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "button",
+              "className": "usage-pill ng-star-inserted",
+              "title": "Types the rules read",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "id": "",
+          "className": "usage-pill",
+          "role": "",
+          "title": "Every document type in this loan",
+          "ariaLabel": "",
+          "textLength": 4,
+          "x": 32,
+          "y": 198,
+          "width": 45,
+          "height": 22,
+          "children": [
+            {
+              "tag": "span",
+              "className": "usage-count",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "usage-count",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 1,
+          "x": 60,
+          "y": 201,
+          "width": 7,
+          "height": 15,
+          "children": []
+        },
+        {
+          "tag": "button",
+          "id": "",
+          "className": "usage-pill",
+          "role": "",
+          "title": "Types Data Extraction, LOS fields or rules read",
+          "ariaLabel": "",
+          "textLength": 16,
+          "x": 81,
+          "y": 198,
+          "width": 127,
+          "height": 22,
+          "children": [
+            {
+              "tag": "span",
+              "className": "usage-count",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "usage-count",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 1,
+          "x": 192,
+          "y": 201,
+          "width": 7,
+          "height": 15,
+          "children": []
+        },
+        {
+          "tag": "button",
+          "id": "",
+          "className": "usage-pill ng-star-inserted",
+          "role": "",
+          "title": "Types Data Extraction reads",
+          "ariaLabel": "",
+          "textLength": 3,
+          "x": 213,
+          "y": 198,
+          "width": 47,
+          "height": 22,
+          "children": [
+            {
+              "tag": "span",
+              "className": "usage-count",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "usage-count",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 1,
+          "x": 243,
+          "y": 201,
+          "width": 7,
+          "height": 15,
+          "children": []
+        },
+        {
+          "tag": "button",
+          "id": "",
+          "className": "usage-pill ng-star-inserted",
+          "role": "",
+          "title": "Types that supply LOS fields",
+          "ariaLabel": "",
+          "textLength": 4,
+          "x": 32,
+          "y": 225,
+          "width": 53,
+          "height": 22,
+          "children": [
+            {
+              "tag": "span",
+              "className": "usage-count",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "usage-count",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 1,
+          "x": 67,
+          "y": 228,
+          "width": 7,
+          "height": 15,
+          "children": []
+        }
+      ]
+    },
+    ".mat-expansion-panel-body *": {
+      "matchCount": 129,
+      "visibleSample": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "d-flex align-items-center justify-content-between tree-search ng-tns-c857250080-3",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 32,
+          "y": 147,
+          "width": 266,
+          "height": 43,
+          "children": [
+            {
+              "tag": "div",
+              "className": "dt-search flex-grow-1 position-relative",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "div",
+              "className": "dropdown",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "dt-search flex-grow-1 position-relative",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 37,
+          "y": 151,
+          "width": 231,
+          "height": 34,
+          "children": [
+            {
+              "tag": "input",
+              "className": "form-control flex-grow-1 ng-untouched ng-pristine ng-valid",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "input",
+          "id": "",
+          "className": "form-control flex-grow-1 ng-untouched ng-pristine ng-valid",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 37,
+          "y": 151,
+          "width": 231,
+          "height": 34,
+          "children": []
+        },
+        {
+          "tag": "div",
+          "id": "borrowerFilterDropdownWrapper",
+          "className": "dropdown",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 274,
+          "y": 156,
+          "width": 20,
+          "height": 24,
+          "children": [
+            {
+              "tag": "a",
+              "className": "searchFilter filter-disabled",
+              "title": "Filter by Borrower",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "borrowerFilterIcon",
+          "className": "searchFilter filter-disabled",
+          "role": "",
+          "title": "Filter by Borrower",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 274,
+          "y": 154,
+          "width": 20,
+          "height": 26,
+          "children": [
+            {
+              "tag": "i",
+              "className": "bi bi-funnel",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".mat-expansion-panel-body nav ul": {
+      "matchCount": 1,
+      "visibleSample": [
+        {
+          "tag": "ul",
+          "id": "",
+          "className": "list-unstyled components",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 276,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 400,
+          "children": [
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "li",
+              "className": "submenu ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".mat-expansion-panel-body nav ul li": {
+      "matchCount": 9,
+      "visibleSample": [
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+              "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 37,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 40,
+          "x": 32,
+          "y": 457,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "id": "",
+          "className": "submenu ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 35,
+          "x": 32,
+          "y": 503,
+          "width": 251,
+          "height": 47,
+          "children": [
+            {
+              "tag": "a",
+              "className": "txtTruncate ng-star-inserted",
+              "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".mat-expansion-panel-body nav ul li a": {
+      "matchCount": 9,
+      "visibleSample": [
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+          "role": "",
+          "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "PROPERTY-APPRAISAL_REPORT_1004 (DTSAPPLR)",
+          "ariaLabel": "",
+          "textLength": 40,
+          "x": 32,
+          "y": 457,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "PROPERTY-FLOOD CERTIFICATE (DTSPROFC)",
+          "ariaLabel": "",
+          "textLength": 35,
+          "x": 32,
+          "y": 503,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".mat-expansion-panel-body nav ul li a span": {
+      "matchCount": 57,
+      "visibleSample": [
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 16,
+          "x": 82,
+          "y": 346,
+          "width": 165,
+          "height": 17,
+          "children": []
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "page-count-badge ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 1,
+          "x": 255,
+          "y": 344,
+          "width": 20,
+          "height": 20,
+          "children": []
+        }
+      ]
+    },
+    ".mat-expansion-panel-body nav .txtTruncate": {
+      "matchCount": 18,
+      "visibleSample": [
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate active-doc d-flex align-items-center ng-star-inserted",
+          "role": "",
+          "title": "1-4_FAMILY_RIDER (DTSFAMLR)",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 32,
+          "y": 336,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 16,
+          "x": 82,
+          "y": 346,
+          "width": 165,
+          "height": 17,
+          "children": []
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CLOSING DISCLOSURE (DTSCLOCD)",
+          "ariaLabel": "",
+          "textLength": 28,
+          "x": 32,
+          "y": 373,
+          "width": 251,
+          "height": 46,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "id": "",
+          "className": "txtTruncate",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 18,
+          "x": 82,
+          "y": 379,
+          "width": 108,
+          "height": 34,
+          "children": []
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "className": "txtTruncate ng-star-inserted",
+          "role": "",
+          "title": "CREDIT-CREDIT REPORT (DTSCREDR)",
+          "ariaLabel": "",
+          "textLength": 22,
+          "x": 32,
+          "y": 420,
+          "width": 251,
+          "height": 36,
+          "children": [
+            {
+              "tag": "span",
+              "className": "expand-arrow expand-arrow-hidden",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi node-icon bi-folder2",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "txtTruncate",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "app-usage-tags",
+              "className": "",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "drop-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "page-count-badge ng-star-inserted",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    ".mat-accordion *": {
+      "matchCount": 132,
+      "visibleSample": [
+        {
+          "tag": "mat-expansion-panel",
+          "id": "",
+          "className": "mat-expansion-panel ng-tns-c857250080-3 mat-expanded mat-expansion-panel-spacing ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 524,
+          "children": [
+            {
+              "tag": "div",
+              "className": "mat-expansion-panel-content ng-tns-c857250080-3 ng-trigger ng-trigger-bodyExpansion",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "cdk-accordion-child-0",
+          "className": "mat-expansion-panel-content ng-tns-c857250080-3 ng-trigger ng-trigger-bodyExpansion",
+          "role": "region",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 523,
+          "children": [
+            {
+              "tag": "div",
+              "className": "mat-expansion-panel-body ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mat-expansion-panel-body ng-tns-c857250080-3",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 367,
+          "x": 16,
+          "y": 147,
+          "width": 298,
+          "height": 523,
+          "children": [
+            {
+              "tag": "div",
+              "className": "d-flex align-items-center justify-content-between tree-search ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "div",
+              "className": "usage-filter ng-star-inserted",
+              "title": "",
+              "ariaLabel": "Show the document types read downstream"
+            },
+            {
+              "tag": "div",
+              "className": "divFilter align-items-center d-flex justify-content-between my-2 ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "nav",
+              "className": "ng-tns-c857250080-3",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "d-flex align-items-center justify-content-between tree-search ng-tns-c857250080-3",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 32,
+          "y": 147,
+          "width": 266,
+          "height": 43,
+          "children": [
+            {
+              "tag": "div",
+              "className": "dt-search flex-grow-1 position-relative",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "div",
+              "className": "dropdown",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "dt-search flex-grow-1 position-relative",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 0,
+          "x": 37,
+          "y": 151,
+          "width": 231,
+          "height": 34,
+          "children": [
+            {
+              "tag": "input",
+              "className": "form-control flex-grow-1 ng-untouched ng-pristine ng-valid",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    "[class*='expected' i]": {
+      "matchCount": 2,
+      "visibleSample": [
+        {
+          "tag": "section",
+          "id": "",
+          "className": "expected-group ng-star-inserted",
+          "role": "",
+          "title": "",
+          "ariaLabel": "Expected, not in this loan",
+          "textLength": 26,
+          "x": 38,
+          "y": 297,
+          "width": 239,
+          "height": 32,
+          "children": [
+            {
+              "tag": "button",
+              "className": "expected-head",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "id": "",
+          "className": "expected-head",
+          "role": "",
+          "title": "",
+          "ariaLabel": "",
+          "textLength": 26,
+          "x": 39,
+          "y": 298,
+          "width": 238,
+          "height": 30,
+          "children": [
+            {
+              "tag": "i",
+              "className": "bi bi-chevron-right expand",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "i",
+              "className": "bi bi-exclamation-triangle-fill head-icon quiet",
+              "title": "",
+              "ariaLabel": ""
+            },
+            {
+              "tag": "span",
+              "className": "head-title",
+              "title": "",
+              "ariaLabel": ""
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "expandedTypeCandidates": [],
+  "downstreamFilterAvailability": {
+    "allVisible": true,
+    "losVisible": true
+  },
+  "drawerGeometry": {
+    "sidebar": [
+      {
+        "tag": "nav",
+        "id": "sidebar",
+        "className": "ng-tns-c857250080-3",
+        "role": "",
+        "ariaLabel": "",
+        "x": 32,
+        "width": 266
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "mat-expansion-panel-body ng-tns-c857250080-3",
+        "role": "",
+        "ariaLabel": "",
+        "x": 16,
+        "width": 298
+      },
+      {
+        "tag": "div",
+        "id": "cdk-accordion-child-0",
+        "className": "mat-expansion-panel-content ng-tns-c857250080-3 ng-trigger ng-trigger-bodyExpansion",
+        "role": "region",
+        "ariaLabel": "",
+        "x": 16,
+        "width": 298
+      },
+      {
+        "tag": "mat-expansion-panel",
+        "id": "",
+        "className": "mat-expansion-panel ng-tns-c857250080-3 mat-expanded mat-expansion-panel-spacing ng-star-inserted",
+        "role": "",
+        "ariaLabel": "",
+        "x": 16,
+        "width": 298
+      },
+      {
+        "tag": "mat-accordion",
+        "id": "",
+        "className": "mat-accordion",
+        "role": "",
+        "ariaLabel": "",
+        "x": 16,
+        "width": 298
+      }
+    ],
+    "resizeHandle": [
+      {
+        "tag": "div",
+        "id": "",
+        "className": "drawer-resize-handle",
+        "role": "separator",
+        "ariaLabel": "Resize the Document Type panel",
+        "x": 306,
+        "width": 8
+      },
+      {
+        "tag": "mat-card",
+        "id": "",
+        "className": "mat-mdc-card mdc-card shadow-sm mat-mdc-card-outlined mdc-card--outlined",
+        "role": "",
+        "ariaLabel": "",
+        "x": 15,
+        "width": 300
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "doc-doctype doc-expand",
+        "role": "",
+        "ariaLabel": "",
+        "x": 15,
+        "width": 300
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "d-flex justify-content-between gap-3 ng-star-inserted",
+        "role": "",
+        "ariaLabel": "",
+        "x": 15,
+        "width": 1250
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "container-fluid",
+        "role": "",
+        "ariaLabel": "",
+        "x": 0,
+        "width": 1280
+      }
+    ]
+  },
+  "apiPaths": [
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v1/projects/{id}/loans/{uuid}/document-types",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v1/projects/{id}/loans/{uuid}/documents/{uuid}/metadata",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v1/projects/{id}/loans/{uuid}/documents/{uuid}/pages/thumbnails",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/available-document-types",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/borrowers",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/export-preview",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files/download",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/validate-submission",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v3/projects/{id}/action-types",
+    "https://msuite-apim-us.azure-api.net/classificationhil/api/v3/projects/{id}/loans/{uuid}/expected-documents",
+    "https://msuite-apim-us.azure-api.net/common//api/v2/projects/{id}/configuration",
+    "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+    "https://msuite-apim-us.azure-api.net/common/api/v2/projects/{id}/configuration",
+    "https://msuite-apim-us.azure-api.net/customer/api/v1/customers/{id}/projects",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/metrics",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/project-breakdown",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/time-analytics",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/getallocatedloan",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/loan-search",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/projects/{id}/loans/{uuid}/",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/statuslist",
+    "https://msuite-apim-us.azure-api.net/loan/api/v1/userlist/customerId/{id}",
+    "https://msuite-apim-us.azure-api.net/user/api/v1/User/Customers/{uuid}/",
+    "https://msuite-apim-us.azure-api.net/user/api/v1/roles",
+    "https://msuite-apim-us.azure-api.net/user/api/v1/users/me"
+  ],
+  "apiResponses": [
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/users/me",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "defaultCustomerId": "int",
+          "email": "str",
+          "firstName": "NoneType",
+          "lastName": "NoneType",
+          "roleIds": {
+            "type": "array",
+            "sample": "int",
+            "length": 2
+          },
+          "roleScope": "str",
+          "roles": {
+            "type": "array",
+            "sample": "str",
+            "length": 2
+          },
+          "status": "str",
+          "tenantId": "str",
+          "userId": "str"
+        },
+        "errorCode": "NoneType",
+        "errors": "NoneType",
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/User/Customers/{uuid}/",
+      "status": 200,
+      "jsonShape": {
+        "type": "array",
+        "sample": {
+          "customerId": "int",
+          "message": "str",
+          "name": "str",
+          "userEmail": "str",
+          "userId": "str"
+        },
+        "length": 5
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/User/Customers/{uuid}/",
+      "status": 200,
+      "jsonShape": {
+        "type": "array",
+        "sample": {
+          "customerId": "int",
+          "message": "str",
+          "name": "str",
+          "userEmail": "str",
+          "userId": "str"
+        },
+        "length": 5
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/users/me",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "defaultCustomerId": "int",
+          "email": "str",
+          "firstName": "NoneType",
+          "lastName": "NoneType",
+          "roleIds": {
+            "type": "array",
+            "sample": "int",
+            "length": 2
+          },
+          "roleScope": "str",
+          "roles": {
+            "type": "array",
+            "sample": "str",
+            "length": 2
+          },
+          "status": "str",
+          "tenantId": "str",
+          "userId": "str"
+        },
+        "errorCode": "NoneType",
+        "errors": "NoneType",
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/User/Customers/{uuid}/",
+      "status": 200,
+      "jsonShape": {
+        "type": "array",
+        "sample": {
+          "customerId": "int",
+          "message": "str",
+          "name": "str",
+          "userEmail": "str",
+          "userId": "str"
+        },
+        "length": 5
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/User/Customers/{uuid}/",
+      "status": 200,
+      "jsonShape": {
+        "type": "array",
+        "sample": {
+          "customerId": "int",
+          "message": "str",
+          "name": "str",
+          "userEmail": "str",
+          "userId": "str"
+        },
+        "length": 5
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/customer/api/v1/customers/{id}/projects",
+      "status": 200,
+      "jsonShape": {
+        "message": "str",
+        "projects": {
+          "type": "array",
+          "sample": {
+            "blob_Connectionstring": "str",
+            "blob_Container_ClientName": "str",
+            "customer": "NoneType",
+            "customerId": "int",
+            "customerIsDeleted": "NoneType",
+            "customerName": "NoneType",
+            "description": "str",
+            "id": "int",
+            "isDeleted": "bool",
+            "name": "str",
+            "projectType": "str"
+          },
+          "length": 7
+        },
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/customer/api/v1/customers/{id}/projects",
+      "status": 200,
+      "jsonShape": {
+        "message": "str",
+        "projects": {
+          "type": "array",
+          "sample": {
+            "blob_Connectionstring": "str",
+            "blob_Container_ClientName": "str",
+            "customer": "NoneType",
+            "customerId": "int",
+            "customerIsDeleted": "NoneType",
+            "customerName": "NoneType",
+            "description": "str",
+            "id": "int",
+            "isDeleted": "bool",
+            "name": "str",
+            "projectType": "str"
+          },
+          "length": 7
+        },
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/customer/api/v1/customers/{id}/projects",
+      "status": 200,
+      "jsonShape": {
+        "message": "str",
+        "projects": {
+          "type": "array",
+          "sample": {
+            "blob_Connectionstring": "str",
+            "blob_Container_ClientName": "str",
+            "customer": "NoneType",
+            "customerId": "int",
+            "customerIsDeleted": "NoneType",
+            "customerName": "NoneType",
+            "description": "str",
+            "id": "int",
+            "isDeleted": "bool",
+            "name": "str",
+            "projectType": "str"
+          },
+          "length": 7
+        },
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/metrics",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "lastUpdated": "str",
+          "statusBreakdown": {
+            "type": "array",
+            "sample": {
+              "count": "int",
+              "percentage": "float",
+              "status": "str",
+              "statusOrder": "int"
+            },
+            "length": 9
+          },
+          "totalLoans": "int",
+          "unassignedLoans": "int",
+          "userWorkloads": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/metrics",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "lastUpdated": "str",
+          "statusBreakdown": {
+            "type": "array",
+            "sample": {
+              "count": "int",
+              "percentage": "float",
+              "status": "str",
+              "statusOrder": "int"
+            },
+            "length": 9
+          },
+          "totalLoans": "int",
+          "unassignedLoans": "int",
+          "userWorkloads": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/time-analytics",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "processingMetrics": {
+            "averageTimeToCompletion": "int",
+            "throughputPerDay": "float"
+          },
+          "timeInStatusMetrics": {
+            "type": "array",
+            "sample": {
+              "averageDays": "float",
+              "loanCount": "int",
+              "maxDays": "int",
+              "medianDays": "int",
+              "minDays": "int",
+              "percentile90Days": "int",
+              "status": "str",
+              "statusOrder": "int"
+            },
+            "length": 11
+          },
+          "volumeTrends": {
+            "type": "array",
+            "sample": {
+              "completedLoans": "int",
+              "date": "str",
+              "newLoans": "int"
+            },
+            "length": 16
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/project-breakdown",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "averageCompletionTime": "int",
+            "completedLoans": "int",
+            "inProgressLoans": "int",
+            "projectId": "int",
+            "projectName": "str",
+            "statusBreakdown": {
+              "type": "array",
+              "sample": {
+                "type": "object",
+                "keys": [
+                  "count",
+                  "percentage",
+                  "status",
+                  "statusOrder"
+                ]
+              },
+              "length": 6
+            },
+            "topUsers": {
+              "type": "array",
+              "sample": null,
+              "length": 0
+            },
+            "totalLoans": "int",
+            "unassignedLoans": "int"
+          },
+          "length": 7
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/project-breakdown",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "averageCompletionTime": "int",
+            "completedLoans": "int",
+            "inProgressLoans": "int",
+            "projectId": "int",
+            "projectName": "str",
+            "statusBreakdown": {
+              "type": "array",
+              "sample": {
+                "type": "object",
+                "keys": [
+                  "count",
+                  "percentage",
+                  "status",
+                  "statusOrder"
+                ]
+              },
+              "length": 6
+            },
+            "topUsers": {
+              "type": "array",
+              "sample": null,
+              "length": 0
+            },
+            "totalLoans": "int",
+            "unassignedLoans": "int"
+          },
+          "length": 7
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/dashboard/time-analytics",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "processingMetrics": {
+            "averageTimeToCompletion": "int",
+            "throughputPerDay": "float"
+          },
+          "timeInStatusMetrics": {
+            "type": "array",
+            "sample": {
+              "averageDays": "float",
+              "loanCount": "int",
+              "maxDays": "int",
+              "medianDays": "int",
+              "minDays": "int",
+              "percentile90Days": "int",
+              "status": "str",
+              "statusOrder": "int"
+            },
+            "length": 11
+          },
+          "volumeTrends": {
+            "type": "array",
+            "sample": {
+              "completedLoans": "int",
+              "date": "str",
+              "newLoans": "int"
+            },
+            "length": 16
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/userlist/customerId/{id}",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "customerId": "int",
+            "roleId": "int",
+            "userEmail": "str",
+            "userId": "str"
+          },
+          "length": 86
+        },
+        "id": "int",
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/statuslist",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "id": "int",
+            "status": "str"
+          },
+          "length": 32
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/customer/api/v1/customers/{id}/projects",
+      "status": 200,
+      "jsonShape": {
+        "message": "str",
+        "projects": {
+          "type": "array",
+          "sample": {
+            "blob_Connectionstring": "str",
+            "blob_Container_ClientName": "str",
+            "customer": "NoneType",
+            "customerId": "int",
+            "customerIsDeleted": "NoneType",
+            "customerName": "NoneType",
+            "description": "str",
+            "id": "int",
+            "isDeleted": "bool",
+            "name": "str",
+            "projectType": "str"
+          },
+          "length": 7
+        },
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/projects/{id}/configuration",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "configurationData": {
+              "ActionAdditionalDetailsEnabled": "NoneType",
+              "AppraisalEnabled": "NoneType",
+              "AppraisalEnvironmentName": "NoneType",
+              "AppraisalReview_EnableDirectPdfSubmission": "bool",
+              "BankStatementIncomeCalculationEnabled": "bool",
+              "BookmarkPDFMaxSizeMB": "NoneType",
+              "BookmarkedPDFIncludeUnsortedDocuments": "bool",
+              "BookmarkedPdfSplitEnabled": "NoneType",
+              "CaaS_ReferenceDataMappings": "bool",
+              "CallGetLosLoanDetails": "NoneType",
+              "CallloanDataValidationReport": "NoneType",
+              "CaptureIncludeExcludeReason": "NoneType",
+              "CheckIfPrioritizationEnabled": "NoneType",
+              "CheckMultiLien": "NoneType",
+              "ClassificationHILExpectedDocuments": "NoneType",
+              "ClassificationHILExpectedDocumentsConfirm": "NoneType",
+              "ClassificationHILLOSStatusupdate": "NoneType",
+              "ClassificationHILSubmitBlock": "bool",
+              "ClassificationHILSubmitBlockMetadata": "NoneType",
+              "ClassificationHilEnabled": "bool",
+              "ConfigApiInstanceId": "NoneType",
+              "ConfigApiModelId": "NoneType",
+              "ConfigApiTenantId": "NoneType",
+              "CopyBlobFileObject": "NoneType",
+              "CreatedAt": "str",
+              "CreatedBy": "str",
+              "CustomerBlobConnectionString": "NoneType",
+              "CustomerBlobContainerClientName": "NoneType",
+              "CustomerId": "int",
+              "CustomerSftpPass": "str",
+              "CustomerSftpPort": "int",
+              "CustomerSftpUrl": "str",
+              "CustomerSftpUser": "str",
+              "DCHIL_AutoMoveExactCopies": "NoneType",
+              "DCHIL_EnableDuplicatePageDetection": "NoneType",
+              "DCHIL_EnableMetadataCopyPrompt": "NoneType",
+              "DCHIL_EnableMetadataOcr": "NoneType",
+              "DCHIL_EnableReassignBorrower": "bool",
+              "DCHIL_EnableVersionOrdering": "NoneType",
+              "DCHIL_EnableVersioningSuggestions": "NoneType",
+              "DEaaS_CaaS_ModelId": "NoneType",
+              "DEaaS_CaaS_ModelInstanceId": "NoneType",
+              "DEaaS_Fee_Type_Suggestions": "NoneType",
+              "DEaaS_Use_CaaS": "NoneType",
+              "DVHIL_EnableChecksView": "NoneType",
+              "DVHIL_EnableLosFieldsView": "NoneType",
+              "DataExportEnabled": "bool",
+              "DataExtractionEnabled": "bool",
+              "DataExtractionSourceFolder": "NoneType",
+              "DataValidationHilEnabled": "bool",
+              "EnableRuleQCComplete": "NoneType",
+              "Enable_HIL_For_Multi_Acc": "bool",
+              "EnforceBalanceContiguity": "NoneType",
+              "EnforceLoanTenureCoverage": "NoneType",
+              "EnforceStatementContiguity": "NoneType",
+              "ExportDocumentTypeCodes": "NoneType",
+              "ExportDocumentTypeFilterEnabled": "NoneType",
+              "ExportDocumentVersionCodes": "NoneType",
+              "ExportMISMOXML": "NoneType",
+              "GenerateBookmarkedPDF": "NoneType",
+              "GenerateChecklistReport": "bool",
+              "GenerateLOSFieldValueArtifact": "NoneType",
+              "GenerateSourceFileIds": "NoneType",
+              "Id": "int",
+              "ImplementClassificationV2": "bool",
+              "ImplementDataExtractionV2": "NoneType",
+              "ImplementVersioningV2": "bool",
+              "IncludeLargeDeposits": "NoneType",
+              "IndexingEnabled": "bool",
+              "IndexingFeedBackEnabled": "NoneType",
+              "IsDeleted": "bool",
+              "LOSPostProcessingEnabled": "bool",
+              "LOSUpdateStatusEnabled": "bool",
+              "LOS_Fields_Use_CaaS": "bool",
+              "LastModifiedAt": "NoneType",
+              "LastModifiedBy": "NoneType",
+              "MergeArtifacts": "bool",
+              "Mergefilesofsametype": "NoneType",
+              "OneVersionPerDocument": "NoneType",
+              "OutboundMethod": "NoneType",
+              "PreIndexed": "NoneType",
+              "PrioritizationRules": "NoneType",
+              "ProjectId": "int",
+              "ProjectSource": "str",
+              "ReassignLOSDocumentsEnabled": "bool",
+              "ResetLoanEnabled": "bool",
+              "RuleValidatorV2": "bool",
+              "RulesCaaSShadowEnabled": "bool",
+              "RulesEngineEnabled": "bool",
+              "RulesReviewHilEnabled": "bool",
+              "RulesSourceCaaSEnabled": "bool",
+              "SFTPSourceType": "str",
+              "ShareIndexingSftp": "NoneType",
+              "ShowStatementStartDateInMonth": "bool",
+              "StripCurrencyFormatting": "bool",
+              "UpdateDataExtractionResultsRequest": "NoneType",
+              "UpdateLosCondition": "NoneType",
+              "UploadClassifiedDocuments": "bool",
+              "UploadFilesMergeEnabled": "NoneType",
+              "VersioningEnabled": "bool",
+              "VersioningLoanBatch": "NoneType",
+              "VersioningMulti": "NoneType",
+              "allow_create_new_borrowers": "NoneType"
+            }
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/roles",
+      "status": 200,
+      "jsonShape": {
+        "message": "str",
+        "roles": {
+          "type": "array",
+          "sample": {
+            "id": "int",
+            "roleName": "str"
+          },
+          "length": 12
+        },
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/users/me",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "defaultCustomerId": "int",
+          "email": "str",
+          "firstName": "NoneType",
+          "lastName": "NoneType",
+          "roleIds": {
+            "type": "array",
+            "sample": "int",
+            "length": 2
+          },
+          "roleScope": "str",
+          "roles": {
+            "type": "array",
+            "sample": "str",
+            "length": 2
+          },
+          "status": "str",
+          "tenantId": "str",
+          "userId": "str"
+        },
+        "errorCode": "NoneType",
+        "errors": "NoneType",
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/customer/api/v1/customers/{id}/projects",
+      "status": 200,
+      "jsonShape": {
+        "message": "str",
+        "projects": {
+          "type": "array",
+          "sample": {
+            "blob_Connectionstring": "str",
+            "blob_Container_ClientName": "str",
+            "customer": "NoneType",
+            "customerId": "int",
+            "customerIsDeleted": "NoneType",
+            "customerName": "NoneType",
+            "description": "str",
+            "id": "int",
+            "isDeleted": "bool",
+            "name": "str",
+            "projectType": "str"
+          },
+          "length": 7
+        },
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/loan-search",
+      "status": 200,
+      "jsonShape": {
+        "applied_filters": {
+          "checklist_type": "str"
+        },
+        "current_count": "int",
+        "filters": {
+          "borrower_names": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          },
+          "classification_hil_duration_max_seconds": "int",
+          "classification_hil_duration_min_seconds": "int",
+          "classification_hil_entered_max": "str",
+          "classification_hil_entered_min": "str",
+          "classification_hil_submitted_max": "NoneType",
+          "classification_hil_submitted_min": "NoneType",
+          "created_date_max": "str",
+          "created_date_min": "str",
+          "data_validation_hil_duration_max_seconds": "NoneType",
+          "data_validation_hil_duration_min_seconds": "NoneType",
+          "data_validation_hil_entered_max": "NoneType",
+          "data_validation_hil_entered_min": "NoneType",
+          "data_validation_hil_submitted_max": "NoneType",
+          "data_validation_hil_submitted_min": "NoneType",
+          "loan_ids": {
+            "type": "array",
+            "sample": "str",
+            "length": 3
+          },
+          "loan_numbers": {
+            "type": "array",
+            "sample": "str",
+            "length": 3
+          },
+          "process_types": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          },
+          "project_names": {
+            "type": "array",
+            "sample": "str",
+            "length": 1
+          },
+          "rules_review_hil_duration_max_seconds": "NoneType",
+          "rules_review_hil_duration_min_seconds": "NoneType",
+          "rules_review_hil_entered_max": "NoneType",
+          "rules_review_hil_entered_min": "NoneType",
+          "rules_review_hil_submitted_max": "NoneType",
+          "rules_review_hil_submitted_min": "NoneType",
+          "statuses": {
+            "type": "array",
+            "sample": "str",
+            "length": 1
+          },
+          "users": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          }
+        },
+        "loans": {
+          "type": "array",
+          "sample": {
+            "borrowerName": "NoneType",
+            "classificationHilEndedAt": "NoneType",
+            "classificationHilStartedAt": "str",
+            "createdDate": "str",
+            "dataValidationHilEndedAt": "NoneType",
+            "dataValidationHilStartedAt": "NoneType",
+            "id": "str",
+            "loanNumber": "str",
+            "loanStatusId": "int",
+            "projectId": "int",
+            "projectName": "str",
+            "resetStatus": "NoneType",
+            "rulesReviewHilEndedAt": "NoneType",
+            "rulesReviewHilStartedAt": "NoneType",
+            "status": "str",
+            "statusOrder": "int",
+            "user": "NoneType",
+            "userId": "NoneType"
+          },
+          "length": 3
+        },
+        "remaining_count": "int",
+        "total_count": "int"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/getallocatedloan",
+      "status": 200,
+      "jsonShape": {
+        "isAllocated": "bool",
+        "loanId": "str",
+        "loanNumber": "str",
+        "loan_Status": "str",
+        "message": "str",
+        "projectId": "int",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/loan-search",
+      "status": 200,
+      "jsonShape": {
+        "applied_filters": {
+          "checklist_type": "str",
+          "loan_numbers": {
+            "type": "array",
+            "sample": "str",
+            "length": 1
+          }
+        },
+        "current_count": "int",
+        "filters": {
+          "borrower_names": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          },
+          "classification_hil_duration_max_seconds": "int",
+          "classification_hil_duration_min_seconds": "int",
+          "classification_hil_entered_max": "str",
+          "classification_hil_entered_min": "str",
+          "classification_hil_submitted_max": "NoneType",
+          "classification_hil_submitted_min": "NoneType",
+          "created_date_max": "str",
+          "created_date_min": "str",
+          "data_validation_hil_duration_max_seconds": "NoneType",
+          "data_validation_hil_duration_min_seconds": "NoneType",
+          "data_validation_hil_entered_max": "NoneType",
+          "data_validation_hil_entered_min": "NoneType",
+          "data_validation_hil_submitted_max": "NoneType",
+          "data_validation_hil_submitted_min": "NoneType",
+          "loan_ids": {
+            "type": "array",
+            "sample": "str",
+            "length": 1
+          },
+          "loan_numbers": {
+            "type": "array",
+            "sample": "str",
+            "length": 3
+          },
+          "process_types": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          },
+          "project_names": {
+            "type": "array",
+            "sample": "str",
+            "length": 1
+          },
+          "rules_review_hil_duration_max_seconds": "NoneType",
+          "rules_review_hil_duration_min_seconds": "NoneType",
+          "rules_review_hil_entered_max": "NoneType",
+          "rules_review_hil_entered_min": "NoneType",
+          "rules_review_hil_submitted_max": "NoneType",
+          "rules_review_hil_submitted_min": "NoneType",
+          "statuses": {
+            "type": "array",
+            "sample": "str",
+            "length": 1
+          },
+          "users": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          }
+        },
+        "loans": {
+          "type": "array",
+          "sample": {
+            "borrowerName": "NoneType",
+            "classificationHilEndedAt": "NoneType",
+            "classificationHilStartedAt": "str",
+            "createdDate": "str",
+            "dataValidationHilEndedAt": "NoneType",
+            "dataValidationHilStartedAt": "NoneType",
+            "id": "str",
+            "loanNumber": "str",
+            "loanStatusId": "int",
+            "projectId": "int",
+            "projectName": "str",
+            "resetStatus": "NoneType",
+            "rulesReviewHilEndedAt": "NoneType",
+            "rulesReviewHilStartedAt": "NoneType",
+            "status": "str",
+            "statusOrder": "int",
+            "user": "NoneType",
+            "userId": "NoneType"
+          },
+          "length": 1
+        },
+        "remaining_count": "int",
+        "total_count": "int"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/customer/api/v1/customers/{id}/projects",
+      "status": 200,
+      "jsonShape": {
+        "message": "str",
+        "projects": {
+          "type": "array",
+          "sample": {
+            "blob_Connectionstring": "str",
+            "blob_Container_ClientName": "str",
+            "customer": "NoneType",
+            "customerId": "int",
+            "customerIsDeleted": "NoneType",
+            "customerName": "NoneType",
+            "description": "str",
+            "id": "int",
+            "isDeleted": "bool",
+            "name": "str",
+            "projectType": "str"
+          },
+          "length": 7
+        },
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/user/api/v1/users/me",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "defaultCustomerId": "int",
+          "email": "str",
+          "firstName": "NoneType",
+          "lastName": "NoneType",
+          "roleIds": {
+            "type": "array",
+            "sample": "int",
+            "length": 2
+          },
+          "roleScope": "str",
+          "roles": {
+            "type": "array",
+            "sample": "str",
+            "length": 2
+          },
+          "status": "str",
+          "tenantId": "str",
+          "userId": "str"
+        },
+        "errorCode": "NoneType",
+        "errors": "NoneType",
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "component": "str",
+            "elapsedTimeinSeconds": "int",
+            "id": "str",
+            "loanId": "str",
+            "type": "str",
+            "typeObjectId": "str",
+            "typeObjectIdInt": "int"
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "component": "str",
+            "elapsedTimeinSeconds": "int",
+            "id": "str",
+            "loanId": "str",
+            "type": "str",
+            "typeObjectId": "str",
+            "typeObjectIdInt": "int"
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v1/projects/{id}/loans/{uuid}/document-types",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "documentTypes": {
+            "type": "array",
+            "sample": {
+              "borrowerLists": {
+                "type": "array",
+                "sample": null,
+                "length": 0
+              },
+              "code": "str",
+              "description": "str",
+              "documentVersionsDtos": {
+                "type": "array",
+                "sample": null,
+                "length": 0
+              },
+              "document_ReOpened_Count": "int",
+              "file_Name": "NoneType",
+              "flagged_For_Review": "bool",
+              "id": "str",
+              "multi_Version": "bool",
+              "page_Count": "int",
+              "post_Processed": "bool",
+              "usage": {
+                "type": "object",
+                "keys": [
+                  "dataExtraction",
+                  "known",
+                  "losFields",
+                  "rules"
+                ]
+              },
+              "versioning_Scope": "str"
+            },
+            "length": 9
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "component": "str",
+            "elapsedTimeinSeconds": "int",
+            "id": "str",
+            "loanId": "str",
+            "type": "str",
+            "typeObjectId": "str",
+            "typeObjectIdInt": "int"
+          },
+          "length": 3
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "component": "str",
+            "elapsedTimeinSeconds": "int",
+            "id": "str",
+            "loanId": "str",
+            "type": "str",
+            "typeObjectId": "str",
+            "typeObjectIdInt": "int"
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "component": "str",
+            "elapsedTimeinSeconds": "int",
+            "id": "str",
+            "loanId": "str",
+            "type": "str",
+            "typeObjectId": "str",
+            "typeObjectIdInt": "int"
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/validate-submission",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "blockers": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          },
+          "canSubmit": "bool",
+          "flaggedDocumentsCount": "int",
+          "heldDocumentsCount": "int",
+          "missingMetadataDocumentsCount": "int",
+          "possibleDuplicates": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          },
+          "validationMode": "bool"
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "component": "str",
+            "elapsedTimeinSeconds": "int",
+            "id": "str",
+            "loanId": "str",
+            "type": "str",
+            "typeObjectId": "str",
+            "typeObjectIdInt": "int"
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/common//api/v2/projects/{id}/configuration",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "configurationData": {
+              "ActionAdditionalDetailsEnabled": "bool",
+              "AppraisalEnabled": "bool",
+              "AppraisalEnvironmentName": "str",
+              "AppraisalReview_EnableDirectPdfSubmission": "bool",
+              "BankStatementIncomeCalculationEnabled": "bool",
+              "BookmarkPDFMaxSizeMB": "int",
+              "BookmarkedPDFIncludeUnsortedDocuments": "bool",
+              "BookmarkedPdfSplitEnabled": "bool",
+              "CaaS_ReferenceDataMappings": "bool",
+              "CallGetLosLoanDetails": "bool",
+              "CallloanDataValidationReport": "bool",
+              "CaptureIncludeExcludeReason": "bool",
+              "CheckIfPrioritizationEnabled": "bool",
+              "CheckMultiLien": "bool",
+              "ClassificationHILExpectedDocuments": "bool",
+              "ClassificationHILExpectedDocumentsConfirm": "bool",
+              "ClassificationHILLOSStatusupdate": "bool",
+              "ClassificationHILSubmitBlock": "bool",
+              "ClassificationHILSubmitBlockMetadata": "bool",
+              "ClassificationHilEnabled": "bool",
+              "ConfigApiInstanceId": "str",
+              "ConfigApiModelId": "str",
+              "ConfigApiTenantId": "str",
+              "CopyBlobFileObject": "bool",
+              "CreatedAt": "str",
+              "CreatedBy": "str",
+              "CustomerBlobConnectionString": "str",
+              "CustomerBlobContainerClientName": "str",
+              "CustomerId": "int",
+              "CustomerSftpPass": "NoneType",
+              "CustomerSftpPort": "NoneType",
+              "CustomerSftpUrl": "NoneType",
+              "CustomerSftpUser": "NoneType",
+              "DCHIL_AutoMoveExactCopies": "bool",
+              "DCHIL_EnableDuplicatePageDetection": "bool",
+              "DCHIL_EnableMetadataCopyPrompt": "bool",
+              "DCHIL_EnableMetadataOcr": "bool",
+              "DCHIL_EnableReassignBorrower": "bool",
+              "DCHIL_EnableVersionOrdering": "bool",
+              "DCHIL_EnableVersioningSuggestions": "bool",
+              "DEaaS_CaaS_ModelId": "str",
+              "DEaaS_CaaS_ModelInstanceId": "str",
+              "DEaaS_Fee_Type_Suggestions": "bool",
+              "DEaaS_Use_CaaS": "bool",
+              "DVHIL_EnableChecksView": "bool",
+              "DVHIL_EnableLosFieldsView": "bool",
+              "DataExportEnabled": "bool",
+              "DataExtractionEnabled": "bool",
+              "DataExtractionSourceFolder": "str",
+              "DataValidationHilEnabled": "bool",
+              "EnableRuleQCComplete": "bool",
+              "Enable_HIL_For_Multi_Acc": "bool",
+              "EnforceBalanceContiguity": "bool",
+              "EnforceLoanTenureCoverage": "bool",
+              "EnforceStatementContiguity": "bool",
+              "ExportDocumentTypeCodes": "NoneType",
+              "ExportDocumentTypeFilterEnabled": "bool",
+              "ExportDocumentVersionCodes": "NoneType",
+              "ExportMISMOXML": "bool",
+              "GenerateBookmarkedPDF": "bool",
+              "GenerateChecklistReport": "bool",
+              "GenerateLOSFieldValueArtifact": "bool",
+              "GenerateSourceFileIds": "bool",
+              "Id": "int",
+              "ImplementClassificationV2": "bool",
+              "ImplementDataExtractionV2": "bool",
+              "ImplementVersioningV2": "bool",
+              "IncludeLargeDeposits": "bool",
+              "IndexingEnabled": "bool",
+              "IndexingFeedBackEnabled": "bool",
+              "IsDeleted": "bool",
+              "LOSPostProcessingEnabled": "bool",
+              "LOSUpdateStatusEnabled": "bool",
+              "LOS_Fields_Use_CaaS": "bool",
+              "LastModifiedAt": "str",
+              "LastModifiedBy": "str",
+              "MergeArtifacts": "bool",
+              "Mergefilesofsametype": "bool",
+              "OneVersionPerDocument": "bool",
+              "OutboundMethod": "str",
+              "PreIndexed": "bool",
+              "PrioritizationRules": "str",
+              "ProjectId": "int",
+              "ProjectSource": "str",
+              "ReassignLOSDocumentsEnabled": "bool",
+              "ResetLoanEnabled": "bool",
+              "RuleValidatorV2": "bool",
+              "RulesCaaSShadowEnabled": "bool",
+              "RulesEngineEnabled": "bool",
+              "RulesReviewHilEnabled": "bool",
+              "RulesSourceCaaSEnabled": "bool",
+              "SFTPSourceType": "str",
+              "ShareIndexingSftp": "bool",
+              "ShowStatementStartDateInMonth": "bool",
+              "StripCurrencyFormatting": "bool",
+              "UpdateDataExtractionResultsRequest": "bool",
+              "UpdateLosCondition": "bool",
+              "UploadClassifiedDocuments": "bool",
+              "UploadFilesMergeEnabled": "bool",
+              "VersioningEnabled": "bool",
+              "VersioningLoanBatch": "bool",
+              "VersioningMulti": "bool",
+              "allow_create_new_borrowers": "bool"
+            }
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files",
+      "status": 200,
+      "jsonShape": {
+        "files": {
+          "type": "array",
+          "sample": {
+            "column": {
+              "Borrower_Id": "NoneType",
+              "Created_Date": "str",
+              "Document_Metadata": "NoneType",
+              "Document_Type_Code": "str",
+              "Document_Version_Code": "NoneType",
+              "Document_Version_Number": "NoneType",
+              "File_Name": "str",
+              "File_Size": "str",
+              "File_Url": "str",
+              "Folder_Path": "str",
+              "Folder_Path_Hash": "str",
+              "Id": "str",
+              "Is_Approved": "bool",
+              "LOS_File_Id": "str",
+              "LOS_Folder_Mode": "NoneType",
+              "LOS_Source_Folder_Id": "str",
+              "LOS_Source_Folder_Name": "str",
+              "Loan_Id": "str",
+              "Page_Count": "int",
+              "Parent_File_IDs": "NoneType",
+              "Parent_File_Id": "NoneType",
+              "Status_Code": "NoneType",
+              "Trust_Score": "NoneType"
+            }
+          },
+          "length": 9
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v1/projects/{id}/loans/{uuid}/documents/{uuid}/metadata",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "allowedMetadata": "str",
+          "borrowerId": "int",
+          "borrowerName": "str",
+          "createdBy": "NoneType",
+          "createdDate": "str",
+          "documentId": "str",
+          "documentTypeCode": "str",
+          "documentTypeDescription": "str",
+          "firstFileId": "str",
+          "metadata": "str",
+          "modifiedBy": "NoneType",
+          "modifiedDate": "str",
+          "pages": {
+            "type": "array",
+            "sample": {
+              "hasImage": "bool",
+              "imageId": "int",
+              "originFileId": "str",
+              "originPageNumber": "int",
+              "pageId": "str",
+              "pageNumber": "int"
+            },
+            "length": 1
+          },
+          "totalPages": "int",
+          "versionCode": "str",
+          "versionDescription": "str"
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "PUT",
+      "url": "https://msuite-apim-us.azure-api.net/common/api/v2/loan-timers",
+      "status": 200,
+      "jsonShape": {
+        "type": "array",
+        "sample": {
+          "message": "str",
+          "success": "bool"
+        },
+        "length": 3
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v1/projects/{id}/loans/{uuid}/documents/{uuid}/metadata",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "allowedMetadata": "str",
+          "borrowerId": "int",
+          "borrowerName": "str",
+          "createdBy": "NoneType",
+          "createdDate": "str",
+          "documentId": "str",
+          "documentTypeCode": "str",
+          "documentTypeDescription": "str",
+          "firstFileId": "str",
+          "metadata": "str",
+          "modifiedBy": "NoneType",
+          "modifiedDate": "str",
+          "pages": {
+            "type": "array",
+            "sample": {
+              "hasImage": "bool",
+              "imageId": "int",
+              "originFileId": "str",
+              "originPageNumber": "int",
+              "pageId": "str",
+              "pageNumber": "int"
+            },
+            "length": 1
+          },
+          "totalPages": "int",
+          "versionCode": "str",
+          "versionDescription": "str"
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/export-preview",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "documents": {
+            "type": "array",
+            "sample": {
+              "alreadyExported": "bool",
+              "borrowerName": "NoneType",
+              "borrowerNumber": "NoneType",
+              "containerName": "str",
+              "containerRuleId": "NoneType",
+              "containerSource": "NoneType",
+              "description": "NoneType",
+              "descriptionRuleId": "NoneType",
+              "documentId": "str",
+              "documentTypeCode": "str",
+              "documentTypeName": "str",
+              "emptyContainerFields": {
+                "type": "array",
+                "sample": null,
+                "length": 0
+              },
+              "emptyDescriptionFields": {
+                "type": "array",
+                "sample": null,
+                "length": 0
+              },
+              "emptyFileNameFields": {
+                "type": "array",
+                "sample": null,
+                "length": 0
+              },
+              "fileName": "str",
+              "fileNameRuleId": "NoneType",
+              "metadata": {
+                "type": "object",
+                "keys": []
+              },
+              "namingFields": {
+                "type": "array",
+                "sample": null,
+                "length": 0
+              },
+              "notMapped": "bool",
+              "pageCount": "int",
+              "versionCode": "NoneType",
+              "versionName": "NoneType",
+              "versionNumber": "NoneType"
+            },
+            "length": 9
+          },
+          "externalSystemCode": "str",
+          "fieldLabels": {
+            "DTSAPPLR": {
+              "appraisal_form_type": "str",
+              "appraised_value": "str",
+              "effective_date": "str"
+            },
+            "DTSCLOCD": {
+              "closing_date": "str",
+              "date_issued_fetch_only_if_it_is_present_else_return_blank": "str",
+              "disbursement_date": "str",
+              "signature_count": "str"
+            },
+            "DTSCREDR": {
+              "date_completed": "str",
+              "date_ordered": "str",
+              "primary_applicant_name": "str",
+              "secondary_applicant_name": "str",
+              "social_security_number": "str"
+            },
+            "DTSFAMLR": {},
+            "DTSPROFC": {},
+            "DTSPROHP": {
+              "policy_end_date": "str",
+              "property_address_in_lowercase": "str"
+            },
+            "DTSPROPC": {
+              "borrower_name": "str",
+              "effective_date": "str",
+              "property_address": "str",
+              "purchase_price": "str"
+            },
+            "DTSPROTR": {},
+            "DTSTAXIS": {}
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v3/projects/{id}/action-types",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "actionTypes": {
+            "type": "array",
+            "sample": {
+              "actionLevel": "str",
+              "code": "str",
+              "undoSupported": "bool"
+            },
+            "length": 14
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/borrowers",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "documentTypeVersions": {
+            "type": "array",
+            "sample": null,
+            "length": 0
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/available-document-types",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "documentTypeVersions": {
+            "type": "array",
+            "sample": {
+              "description": "str",
+              "document_Type_Code": "str",
+              "losContainers": {
+                "type": "array",
+                "sample": null,
+                "length": 0
+              },
+              "multi_Version": "bool",
+              "usage": {
+                "type": "object",
+                "keys": [
+                  "dataExtraction",
+                  "known",
+                  "losFields",
+                  "rules"
+                ]
+              },
+              "versioning_Scope": "str"
+            },
+            "length": 677
+          },
+          "loanId": "str",
+          "projectId": "int",
+          "versioningEnabled": "bool"
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v1/projects/{id}/loans/{uuid}/documents/{uuid}/pages/thumbnails",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "documentDetails": {
+            "type": "array",
+            "sample": {
+              "imageId": "str",
+              "originFileId": "str",
+              "originPageNumber": "int",
+              "pageId": "str",
+              "pageNumber": "int",
+              "rotationValue": "int",
+              "thumbnailPath": "str"
+            },
+            "length": 1
+          }
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v3/projects/{id}/loans/{uuid}/expected-documents",
+      "status": 200,
+      "jsonShape": {
+        "available": "bool",
+        "confirmAtSubmit": "bool",
+        "decisionsAvailable": "bool",
+        "enabled": "bool",
+        "items": {
+          "type": "array",
+          "sample": null,
+          "length": 0
+        },
+        "known": {
+          "list": "bool",
+          "rules": "bool",
+          "usage": "bool"
+        },
+        "loanTypeCode": "NoneType",
+        "loanTypeEmpty": "bool",
+        "usedIfPresentRuleCount": "int"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/projects/{id}/loans/{uuid}/",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "borrower_Count": "NoneType",
+            "borrower_Name": "NoneType",
+            "created_By": "str",
+            "created_Date": "str",
+            "elapsed_Time": "NoneType",
+            "end_Date": "NoneType",
+            "files_Count": "NoneType",
+            "id": "str",
+            "isDeleted": "bool",
+            "loS_Loan_Id": "str",
+            "loan_Number": "str",
+            "loan_Status_Id": "int",
+            "loan_Type_Code": "NoneType",
+            "modified_By": "str",
+            "modified_Date": "str",
+            "project_Id": "int",
+            "start_Date": "NoneType"
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files/download",
+      "status": 200,
+      "jsonShape": "non-json-or-unreadable"
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files/download",
+      "status": 200,
+      "jsonShape": "non-json-or-unreadable"
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files/download",
+      "status": 200,
+      "jsonShape": "non-json-or-unreadable"
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/loan/api/v1/projects/{id}/loans/{uuid}/",
+      "status": 200,
+      "jsonShape": {
+        "data": {
+          "type": "array",
+          "sample": {
+            "borrower_Count": "NoneType",
+            "borrower_Name": "NoneType",
+            "created_By": "str",
+            "created_Date": "str",
+            "elapsed_Time": "NoneType",
+            "end_Date": "NoneType",
+            "files_Count": "NoneType",
+            "id": "str",
+            "isDeleted": "bool",
+            "loS_Loan_Id": "str",
+            "loan_Number": "str",
+            "loan_Status_Id": "int",
+            "loan_Type_Code": "NoneType",
+            "modified_By": "str",
+            "modified_Date": "str",
+            "project_Id": "int",
+            "start_Date": "NoneType"
+          },
+          "length": 1
+        },
+        "message": "str",
+        "success": "bool"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files/download",
+      "status": 200,
+      "jsonShape": "non-json-or-unreadable"
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files/download",
+      "status": 200,
+      "jsonShape": "non-json-or-unreadable"
+    },
+    {
+      "method": "GET",
+      "url": "https://msuite-apim-us.azure-api.net/classificationhil/api/v2/projects/{id}/loans/{uuid}/files/download",
+      "status": 200,
+      "jsonShape": "non-json-or-unreadable"
+    }
+  ],
+  "activeFilterBarAfterLOS": {
+    "tag": "div",
+    "className": "divFilter align-items-center d-flex justify-content-between my-2 ng-tns-c857250080-3",
+    "children": [
+      {
+        "tag": "label",
+        "id": "",
+        "className": "flex-grow-1 ng-star-inserted",
+        "role": "",
+        "title": "",
+        "text": "Filter: Used downstream (LOS)"
+      },
+      {
+        "tag": "span",
+        "id": "",
+        "className": "clear ng-star-inserted",
+        "role": "",
+        "title": "",
+        "text": "Clear"
+      }
+    ]
+  },
+  "pickerCandidates": {
+    "button": [
+      {
+        "tag": "button",
+        "text": "Submit",
+        "title": "",
+        "ariaLabel": "",
+        "className": "btn btn-sm btn-primary",
+        "role": ""
+      },
+      {
+        "tag": "button",
+        "text": "New",
+        "title": "Add a new document type to this loan",
+        "ariaLabel": "",
+        "className": "btn btn-sm btn-outline-primary",
+        "role": ""
+      },
+      {
+        "tag": "button",
+        "text": "Expected, not in this loan",
+        "title": "",
+        "ariaLabel": "",
+        "className": "expected-head",
+        "role": ""
+      }
+    ],
+    "a": [
+      {
+        "tag": "a",
+        "text": "Reclassify",
+        "title": "",
+        "ariaLabel": "",
+        "className": "ng-star-inserted",
+        "role": ""
+      }
+    ],
+    "[role='dialog']": [],
+    "[role='menu']": [],
+    "[role='option']": [],
+    "mat-dialog-container": []
+  }
+}
